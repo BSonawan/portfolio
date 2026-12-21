@@ -1,13 +1,15 @@
+import { useReducedMotion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
 
 export default function TypingText({ words }) {
+  const reduceMotion = useReducedMotion();
   const safeWords = useMemo(() => words.filter(Boolean), [words]);
   const [wordIndex, setWordIndex] = useState(0);
   const [letterIndex, setLetterIndex] = useState(0);
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    if (!safeWords.length) return undefined;
+    if (reduceMotion || !safeWords.length) return undefined;
 
     const current = safeWords[wordIndex];
     const atEnd = letterIndex === current.length;
@@ -30,11 +32,13 @@ export default function TypingText({ words }) {
     }, delay);
 
     return () => window.clearTimeout(timer);
-  }, [deleting, letterIndex, safeWords, wordIndex]);
+  }, [deleting, letterIndex, reduceMotion, safeWords, wordIndex]);
+
+  if (!safeWords.length) return null;
 
   return (
     <span className="typing-text" aria-label={safeWords[wordIndex]}>
-      {safeWords[wordIndex]?.slice(0, letterIndex)}
+      {reduceMotion ? safeWords[0] : safeWords[wordIndex]?.slice(0, letterIndex)}
       <span className="typing-caret" aria-hidden="true" />
     </span>
   );

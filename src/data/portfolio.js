@@ -1,42 +1,64 @@
 import {
+  FaBrain,
+  FaCode,
+  FaCss3Alt,
+  FaDatabase,
+  FaGitAlt,
   FaGithub,
-  FaLinkedin,
+  FaHtml5,
   FaJava,
+  FaLaptopCode,
+  FaLinkedin,
+  FaNetworkWired,
   FaPython,
   FaReact,
-  FaHtml5,
-  FaCss3Alt,
-  FaGitAlt
+  FaServer,
+  FaTools
 } from "react-icons/fa";
 import {
+  SiDjango,
+  SiDocker,
+  SiFlask,
   SiJavascript,
   SiMysql,
-  SiTensorflow,
-  SiPandas,
   SiNumpy,
+  SiPandas,
+  SiPostgresql,
+  SiPostman,
   SiScikitlearn,
-  SiTailwindcss,
-  SiVite,
+  SiSocketdotio,
   SiSpringboot,
-  SiSocketdotio
+  SiTailwindcss,
+  SiTensorflow
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 
 export const personal = {
   name: "Bhavesh Sonawane",
-  role: "Aspiring Java Developer",
-  college: "Trinity Academy of Engineering",
+  role: "Java Full Stack Developer",
+  headline: "Building scalable Java backends & intelligent web applications.",
+  college: "Trinity Academy of Engineering, Pune",
+  location: "Pune, Maharashtra, India",
   email: "bhaveshsonawane135@gmail.com",
   phone: "+91 9359899689",
   github: "https://github.com/BSonawan",
   linkedin: "https://www.linkedin.com/in/bhavesh-sonawane-b84100341/",
+  resume: "/Bhavesh_Sonawane_MCA.pdf",
+  availability: "Open to SDE · Java Full Stack · Backend & AI/ML Roles",
   typingRoles: [
-    "MCA Student",
-    "Java Developer",
-    "Machine Learning Enthusiast",
-    "Future Software Engineer"
+    "Java Full Stack Developer",
+    "Spring Boot & REST API Engineer",
+    "Applied AI / ML Builder",
+    "MCA Candidate · 8.88 CGPA"
   ]
 };
+
+export const highlights = [
+  { value: "8.88", suffix: "/10", label: "MCA CGPA", detail: "Trinity Academy, Pune" },
+  { value: "2", suffix: "", label: "Internships", detail: "GTT Data & Vital Skills" },
+  { value: "5", suffix: "+", label: "Shipped Projects", detail: "Spring Boot, React & NLP" },
+  { value: "SIH '26", suffix: "", label: "Hackathon & Aavishkar", detail: "National & Zonal Tech" }
+];
 
 export const socials = [
   { label: "GitHub", href: personal.github, icon: FaGithub },
@@ -45,147 +67,306 @@ export const socials = [
 
 export const skills = [
   {
-    group: "Programming",
+    group: "Backend & APIs",
+    icon: FaServer,
     items: [
-      { name: "Java", icon: FaJava, href: "https://www.java.com/" },
+      { name: "Spring Boot", icon: SiSpringboot, href: "https://spring.io/projects/spring-boot" },
+      { name: "RESTful APIs", icon: FaNetworkWired, href: "https://restfulapi.net/" },
+      { name: "JWT & RBAC", icon: FaServer, href: "https://jwt.io/" },
+      { name: "Django & Flask", icon: SiDjango, href: "https://www.djangoproject.com/" }
+    ]
+  },
+  {
+    group: "Languages & Core CS",
+    icon: FaCode,
+    items: [
+      { name: "Java 21", icon: FaJava, href: "https://www.java.com/" },
       { name: "Python", icon: FaPython, href: "https://www.python.org/" },
-      { name: "SQL", icon: SiMysql, href: "https://www.mysql.com/" },
-      { name: "JavaScript", icon: SiJavascript, href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" }
+      { name: "JavaScript", icon: SiJavascript, href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
+      { name: "DSA & OOP", icon: FaLaptopCode, href: "https://docs.oracle.com/javase/tutorial/java/concepts/" }
     ]
   },
   {
-    group: "Machine Learning",
+    group: "Frontend & Web",
+    icon: FaReact,
     items: [
-      { name: "TensorFlow", icon: SiTensorflow, href: "https://www.tensorflow.org/" },
-      { name: "Pandas", icon: SiPandas, href: "https://pandas.pydata.org/" },
-      { name: "NumPy", icon: SiNumpy, href: "https://numpy.org/" },
-      { name: "Scikit-Learn", icon: SiScikitlearn, href: "https://scikit-learn.org/" }
-    ]
-  },
-  {
-    group: "Web Development",
-    items: [
-      { name: "HTML", icon: FaHtml5, href: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
-      { name: "CSS", icon: FaCss3Alt, href: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
-      { name: "React", icon: FaReact, href: "https://react.dev/" },
+      { name: "React.js", icon: FaReact, href: "https://react.dev/" },
+      { name: "HTML5", icon: FaHtml5, href: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
+      { name: "CSS3", icon: FaCss3Alt, href: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
       { name: "Tailwind CSS", icon: SiTailwindcss, href: "https://tailwindcss.com/" }
     ]
   },
   {
-    group: "Tools",
+    group: "Databases",
+    icon: FaDatabase,
     items: [
-      { name: "Git", icon: FaGitAlt, href: "https://git-scm.com/" },
-      { name: "GitHub", icon: FaGithub, href: "https://github.com/" },
-      { name: "VS Code", icon: VscVscode, href: "https://code.visualstudio.com/" },
-      { name: "MySQL", icon: SiMysql, href: "https://www.mysql.com/" }
+      { name: "PostgreSQL", icon: SiPostgresql, href: "https://www.postgresql.org/" },
+      { name: "MySQL", icon: SiMysql, href: "https://www.mysql.com/" },
+      { name: "Hibernate / JPA", icon: SiSpringboot, href: "https://hibernate.org/" },
+      { name: "SQL & DBMS", icon: FaDatabase, href: "https://www.postgresql.org/docs/" }
     ]
+  },
+  {
+    group: "AI & Machine Learning",
+    icon: FaBrain,
+    items: [
+      { name: "TensorFlow & Keras", icon: SiTensorflow, href: "https://www.tensorflow.org/" },
+      { name: "BERT / NLP", icon: FaBrain, href: "https://huggingface.co/" },
+      { name: "Scikit-Learn", icon: SiScikitlearn, href: "https://scikit-learn.org/" },
+      { name: "Pandas & NumPy", icon: SiPandas, href: "https://pandas.pydata.org/" }
+    ]
+  },
+  {
+    group: "Tools & DevOps",
+    icon: FaTools,
+    items: [
+      { name: "Git & GitHub", icon: FaGitAlt, href: "https://git-scm.com/" },
+      { name: "Docker", icon: SiDocker, href: "https://www.docker.com/" },
+      { name: "Postman", icon: SiPostman, href: "https://www.postman.com/" },
+      { name: "VS Code", icon: VscVscode, href: "https://code.visualstudio.com/" }
+    ]
+  }
+];
+
+export const experiences = [
+  {
+    role: "Machine Learning Intern",
+    company: "GTT Data Solutions Ltd.",
+    dates: "Feb 2026 – Apr 2026",
+    location: "Pune, Maharashtra",
+    badge: "On-site / Industry Internship",
+    summary:
+      "Applied machine learning workflows to real-world datasets, collaborating with teammates to turn raw data into evaluated predictive models.",
+    highlights: [
+      "Preprocessed real-world datasets and iterated on supervised ML models and evaluation metrics.",
+      "Participated in project-based model development exercises and structured technical reviews.",
+      "Collaborated with team members to analyze problem statements and propose data-driven engineering solutions."
+    ],
+    tech: ["Python", "Scikit-Learn", "Pandas", "NumPy", "Machine Learning"]
+  },
+  {
+    role: "Java Programming Virtual Intern",
+    company: "Vital Skills · Techkriti, IIT Kanpur",
+    dates: "Jul 2024 – Aug 2024",
+    location: "Remote",
+    badge: "Virtual Internship",
+    summary:
+      "Completed an intensive Java programming internship conducted in association with Techkriti, IIT Kanpur, strengthening core OOP and problem-solving.",
+    highlights: [
+      "Built modular Java console and logic exercises emphasizing OOP principles and exception handling.",
+      "Practiced clean application structuring, collections, and systematic debugging workflows."
+    ],
+    tech: ["Java", "OOP", "Collections", "Debugging", "DSA Fundamentals"]
   }
 ];
 
 export const educationTimeline = [
   {
-    year: "Current",
-    title: "MCA Program",
-    place: "Trinity Academy of Engineering",
+    year: "Expected 2027",
+    title: "Master of Computer Applications (MCA)",
+    place: "Trinity Academy of Engineering, Pune",
+    score: "CGPA: 8.88 / 10.00",
+    current: true,
     description:
-      "Building strong foundations in software engineering, Java development, database systems, web technologies, and intelligent systems."
+      "Focused on Java full-stack engineering, Spring Boot microservices, database internals, and applied machine learning systems."
   },
   {
-    year: "Focus",
-    title: "Career Preparation",
-    place: "Software Engineering Path",
+    year: "2025",
+    title: "BBA (Computer Applications)",
+    place: "Panchvati College of Management, Nashik",
+    score: "CGPA: 7.14 / 10.00",
+    current: false,
     description:
-      "Improving technical depth through projects, certifications, machine learning practice, and full-stack application development."
+      "Built strong fundamentals in software development, relational databases, web programming, and computer science concepts."
   },
   {
-    year: "Goal",
-    title: "Future Software Engineer and Entrepreneur",
-    place: "Technology Driven Career",
-    description:
-      "Aiming to create practical products, contribute to professional teams, and build scalable solutions with real-world value."
+    year: "2022",
+    title: "Higher Secondary Certificate (HSC)",
+    place: "LVH College of Arts, Commerce and Science, Nashik",
+    score: "Percentage: 60.40%",
+    current: false,
+    description: "Completed higher secondary education with analytical and quantitative foundations."
+  },
+  {
+    year: "2020",
+    title: "Secondary School Certificate (SSC)",
+    place: "Madhyamik Vidyalaya, Untwadi CIDCO, Nashik",
+    score: "Percentage: 82.60%",
+    current: false,
+    description: "Achieved distinction-level academic performance with strong interest in mathematics and computing."
   }
 ];
 
 export const projects = [
   {
-    title: "FlowerSense AI",
-    category: "Machine Learning",
+    title: "ProblemCircle",
+    category: "Full Stack & NLP",
+    filterKey: "fullstack",
+    badge: "Featured Architecture",
     description:
-      "An intelligent flower classification and recognition system using machine learning and computer vision techniques.",
+      "A Q&A community platform built with Java 21, Spring Boot 3, React, PostgreSQL, and Python NLP services.",
     details:
-      "FlowerSense AI identifies flower species from uploaded images and returns accurate classification results using a trained ML workflow supported by Python data libraries.",
-    role: "ML workflow, preprocessing, model training, and prediction flow",
-    impact: "Turns image input into practical species predictions through a trained computer vision pipeline.",
+      "ProblemCircle integrates five core community workflows—question posting, answers, voting, discussion saving, and bounty management—secured with JWT authentication and backed by BERT and Sentence-BERT NLP services.",
+    role: "Full-stack architecture, Spring Boot REST APIs, JWT security, PostgreSQL schema, and Python NLP microservice integration",
+    impact: "Combines reliable Java backend engineering with automated toxic-comment filtering and duplicate-question detection.",
     features: [
-      "Image upload and flower species prediction",
-      "Dataset preprocessing with Python data libraries",
-      "Model training workflow for classification"
+      "5 core features: Q&A, voting, saves & bounty management",
+      "JWT authentication & role-based authorization",
+      "BERT & Sentence-BERT Python REST microservices"
     ],
-    learning: "Improved understanding of image classification, model evaluation, and ML project structure.",
-    tech: ["Python", "TensorFlow", "NumPy", "Pandas", "Machine Learning"],
-    color: "from-cyan-400 to-emerald-400",
-    github: personal.github,
+    tech: ["Java 21", "Spring Boot 3", "React.js", "PostgreSQL", "Python", "BERT", "JWT"],
+    icons: [SiSpringboot, FaReact],
+    color: "",
+    github: "https://github.com/BSonawan/problem-circle",
     live: "#"
   },
   {
-    title: "Intranet Chatting Application with Whiteboard",
-    category: "Realtime Collaboration",
+    title: "FlowerSense AI · Iris Classifier",
+    category: "Computer Vision & AI",
+    filterKey: "ai",
+    badge: "105 Species · CNN",
     description:
-      "A real-time communication platform with messaging, group chats, file sharing, and collaborative whiteboard features.",
+      "A flower recognition system using TensorFlow, Keras, MobileNetV2, and Flask APIs for image and webcam predictions.",
     details:
-      "Designed for organizations and educational institutions, this app supports authentication, WebSocket communication, shared files, and an interactive whiteboard workspace.",
-    role: "Backend logic, realtime communication flow, database structure, and UI integration",
-    impact: "Helps teams communicate inside a local network with messaging and shared visual collaboration.",
+      "Trained convolutional and MobileNetV2 models across 16,500+ images covering 105 flower species (plus dedicated Iris classification across Setosa, Versicolor, and Virginica), served via Flask APIs with image upload, webcam prediction, and analytics.",
+    role: "Dataset preprocessing, CNN / MobileNetV2 training pipeline, Flask REST APIs, and analytics dashboard",
+    impact: "Delivers fast species predictions across upload, webcam, and batch classification workflows.",
     features: [
-      "Realtime one-to-one and group messaging",
-      "Collaborative whiteboard workspace",
-      "File sharing and authenticated access"
+      "105 flower species across 16,500+ training images",
+      "MobileNetV2 transfer learning & CNN classification",
+      "Flask REST APIs with upload, webcam & batch prediction"
     ],
-    learning: "Strengthened Java, Spring Boot, WebSocket, and database-backed application development.",
-    tech: ["Java", "Spring Boot", "WebSocket", "MySQL", "HTML", "CSS", "JavaScript"],
+    tech: ["Python", "Flask", "TensorFlow", "Keras", "MobileNetV2", "NumPy"],
+    icons: [SiTensorflow, SiFlask],
+    color: "",
+    github: "https://github.com/BSonawan/IRIS-FLOWER-CLASSIFICATION",
+    live: "#"
+  },
+  {
+    title: "Intranet Chat & Whiteboard",
+    category: "Realtime Collaboration",
+    filterKey: "fullstack",
+    badge: "WebSocket & Sockets",
+    description:
+      "A local-network chat and whiteboard application for messaging, file sharing, and synchronized collaboration.",
+    details:
+      "Engineered for classrooms and organizations using Java client-server architecture, socket/WebSocket communication, Swing/AWT & web interfaces, authenticated access, and MySQL persistence.",
+    role: "Socket/WebSocket messaging engine, collaborative whiteboard sync, authentication, and MySQL schema",
+    impact: "Enables zero-internet local team collaboration with simultaneous chat and visual whiteboarding.",
+    features: [
+      "Real-time one-to-one & group intranet messaging",
+      "Shared interactive collaborative whiteboard",
+      "File sharing & authenticated access control"
+    ],
+    tech: ["Java", "Spring Boot", "WebSocket", "Socket Programming", "MySQL", "Swing/AWT"],
     icons: [SiSpringboot, SiSocketdotio],
-    color: "from-blue-500 to-violet-500",
-    github: personal.github,
+    color: "",
+    github: "https://github.com/BSonawan/Intranet-Chat-Application",
     live: "#"
   },
   {
     title: "Campus Connect",
     category: "Campus Platform",
+    filterKey: "fullstack",
+    badge: "RBAC & Workflows",
     description:
-      "A campus communication platform connecting students and faculty through announcements, events, and academic resources.",
+      "A role-based campus platform for posts, events, announcements, and administrator approval workflows.",
     details:
-      "Campus Connect centralizes dashboards, campus updates, academic resource sharing, event notifications, and faculty-student communication.",
-    role: "Application planning, frontend screens, database flow, and feature implementation",
-    impact: "Brings important campus communication into one organized student-friendly platform.",
+      "Built with backend REST APIs, PostgreSQL data modeling, JWT authentication, and student/faculty interaction features to unify campus communication in one responsive hub.",
+    role: "Backend APIs, PostgreSQL integration, JWT & RBAC security, and responsive frontend screens",
+    impact: "Streamlines campus announcements, event coordination, and academic resource sharing.",
     features: [
-      "Announcements, events, and academic resources",
-      "Student and faculty communication support",
-      "Central dashboard for campus updates"
+      "Posts, comments, likes & event announcements",
+      "JWT auth, RBAC & administrator approval workflows",
+      "PostgreSQL-backed student & faculty portal"
     ],
-    learning: "Practiced full-stack thinking, database design, and user-focused feature planning.",
-    tech: ["Java", "MySQL", "HTML", "CSS", "JavaScript"],
-    color: "from-fuchsia-500 to-cyan-400",
+    tech: ["Django", "PostgreSQL", "JWT", "HTML5", "CSS3", "JavaScript"],
+    icons: [SiDjango, SiPostgresql],
+    color: "",
     github: personal.github,
+    live: "#"
+  },
+  {
+    title: "Tourism Management System",
+    category: "Web Application",
+    filterKey: "fullstack",
+    badge: "End-to-End CRUD",
+    description:
+      "A web application for tourism destination listings, booking workflows, and relational database records.",
+    details:
+      "Designed to bring travel itineraries, customer workflows, and structured backend management together with clean database CRUD operations.",
+    role: "Application workflow design, relational database CRUD implementation, and UI screens",
+    impact: "Consolidates tourism operations and customer-facing data into a single structured interface.",
+    features: [
+      "Centralized destination & itinerary workflows",
+      "Relational database CRUD management",
+      "Clean, structured user interface"
+    ],
+    tech: ["Java", "SQL", "HTML5", "CSS3", "JavaScript"],
+    icons: [FaJava, SiMysql],
+    color: "",
+    github: "https://github.com/BSonawan/Tourism-Management-system",
     live: "#"
   }
 ];
 
 export const certifications = [
-  "Java Development Foundations",
-  "Machine Learning Practice",
-  "Full Stack Web Development",
-  "Database Management with MySQL"
+  {
+    title: "Machine Learning Internship Certification",
+    issuer: "GTT Data Solutions Ltd.",
+    detail: "Practical ML model development, dataset analysis, and project delivery."
+  },
+  {
+    title: "Java Programming Virtual Internship",
+    issuer: "Vital Skills · Techkriti, IIT Kanpur",
+    detail: "Core Java OOP, collections, application logic, and debugging fundamentals."
+  },
+  {
+    title: "Java Development Basics",
+    issuer: "Applied Software Track",
+    detail: "Object-oriented design, exception handling, and relational database integration."
+  },
+  {
+    title: "German Language Certification (A1)",
+    issuer: "College-Level Beginner Track",
+    detail: "Foundational German reading, writing, and conversational communication."
+  }
 ];
 
 export const achievements = [
   {
-    title: "College Chess Competition Winner",
-    description: "Demonstrated focus, strategy, and decision-making under pressure."
+    title: "Smart India Hackathon (SIH) 2026",
+    tag: "National Hackathon · Team 107",
+    description:
+      "Competed as part of Team 107, architecting and pitching practical software solutions under rapid hackathon delivery constraints."
   },
   {
-    title: "NSS Volunteer",
-    description: "Contributed to community-focused initiatives with teamwork and responsibility."
+    title: "Aavishkar 2026–2027 Zonal Research",
+    tag: "Engineering & Technology",
+    description:
+      "Presented an applied engineering project at the zonal-level Aavishkar Inter-University Research Project Competition."
+  },
+  {
+    title: "College Chess Competition Winner",
+    tag: "Strategy & Focus",
+    description:
+      "Won the college-level chess championship during BBA(CA), demonstrating composure, pattern analysis, and decision-making under pressure."
+  },
+  {
+    title: "Inter-Campus Tug of War & NSS Volunteer",
+    tag: "Teamwork & Leadership",
+    description:
+      "Member of the winning inter-campus Tug of War team and active National Service Scheme (NSS) community volunteer."
   }
 ];
 
-export const navItems = ["home", "about", "skills", "education", "projects", "certifications", "achievements", "contact"];
+export const navItems = [
+  "home",
+  "about",
+  "skills",
+  "experience",
+  "projects",
+  "education",
+  "achievements",
+  "contact"
+];

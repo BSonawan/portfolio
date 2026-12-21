@@ -6,5 +6,16 @@ export default defineConfig({
   server: {
     host: "0.0.0.0",
     port: 5173
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          "three-vendor": ["three", "@react-three/fiber", "@react-three/drei"],
+          "motion-vendor": ["framer-motion", "gsap", "lenis"],
+          "icons-vendor": ["react-icons"]
+        }
+      }
+    }
   }
 });
